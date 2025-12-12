@@ -1,0 +1,117 @@
+/* ---------- RESET / SEGURIDAD ---------- */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+
+/* Contenedor principal: fondo llamativo pero seguro */
+.skills-page {
+  padding: 100px 100px;
+  max-width: 5000px;
+  margin: 100px auto;
+  border-radius: 18px;
+
+  /* fondo seguro: degradado pero sin animación intensa */
+  background: linear-gradient(135deg, #1f1630 0%, #55307a 50%, #7a2fb2 100%);
+  color: #ffffff;
+  min-height: 420px;
+}
+
+/* Títulos */
+.titulo {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+.subtitulo {
+  text-align: center;
+  font-size: 16px;
+  color: #e9e6ff;
+  margin-bottom: 30px;
+}
+
+/* Grid: responsive y seguro */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+  align-items: stretch;
+  padding: 10px;
+}
+
+/* Tarjeta (cuadrito) */
+.skill-card.square {
+  width: 190px;
+  padding: 20px;
+  background: rgba(255,255,255,0.06); /* semi-transparente para ver el fondo */
+  border-radius: 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+/* Hover suave (no rompe nada) */
+.skill-card.square:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.6);
+}
+
+/* Icono */
+.skill-icon {
+  font-size: 56px;
+  margin: 6px auto 0;
+  display: block;
+  filter: drop-shadow(0 6px 18px rgba(0,0,0,0.6));
+}
+
+/* Colores por tecnología */
+.js { color: #f7df1e; }
+.css { color: #2965f1; }
+.html { color: #e34c26; }
+.react { color: #61dafb; }
+.bs { color: #7952b3; }
+
+/* Nivel y porcentaje */
+.nivel {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  font-weight: 600;
+}
+
+/* Barra de progreso simple y segura */
+.barra {
+  width: 100%;
+  height: 10px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+.progreso {
+  height: 100%;
+  background: linear-gradient(90deg,#00f0b5,#00c8ff);
+  border-radius: 10px;
+  transition: width 0.6s ease;
+}
+
+/* Porcentaje (texto) */
+.porcentaje {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 6px;
+}
+
+/* Responsive: tarjetas centradas y adaptables */
+@media (max-width: 640px) {
+  .skill-card.square { width: 140px; padding: 14px; }
+  .skill-icon { font-size: 44px; }
+  .skills-page { padding: 40px 12px; margin: 20px; }
+}

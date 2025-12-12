@@ -1,0 +1,151 @@
+/* Fondo general */
+.proyectos-container {
+  padding: 80px 40px;
+  background: linear-gradient(135deg, #e8f0ff, #d4e3ff);
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Títulos */
+.proyectos-title {
+  font-size: 50px;
+  font-weight: 800;
+  color: #24345a;
+  margin-bottom: 10px;
+}
+
+.proyectos-subtitle {
+  font-size: 18px;
+  color: #445;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+/* Grid */
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 35px;
+}
+
+/* Cards */
+.proyecto-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 40, 0.15);
+  transition: 0.3s ease;
+  border: 1px solid rgba(60, 80, 140, 0.1);
+}
+
+.proyecto-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 60, 0.2);
+}
+
+/* Imagen */
+.proyecto-img-container {
+  width: 100%;
+  height: 190px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.proyecto-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.proyecto-card:hover .proyecto-img {
+  transform: scale(1.07);
+  filter: brightness(0.9);
+}
+
+/* Títulos */
+.proyecto-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1b1f3b;
+}
+
+/* Descripción */
+.proyecto-desc {
+  color: #555;
+  font-size: 15px;
+  margin: 10px 0 15px;
+  min-height: 45px;
+}
+
+/* Tecnologías */
+.tecnologias {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tech-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #e6edff;
+  border-radius: 14px;
+  padding: 6px 14px;
+  font-size: 14px;
+  color: #2b3a70;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.tech-item:hover {
+  background: #cddaff;
+  transform: translateY(-3px);
+}
+
+/* Botones */
+.proyecto-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-ver,
+.btn-demo {
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+/* Botón Código */
+.btn-ver {
+  background: linear-gradient(135deg, #324b92, #5467d0);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(40, 60, 120, 0.3);
+}
+
+.btn-ver:hover {
+  background: linear-gradient(135deg, #24356d, #4357b5);
+}
+
+/* Botón Demo */
+.btn-demo {
+  background: #fff;
+  border: 2px solid #324b92;
+  color: #324b92;
+}
+
+.btn-demo:hover {
+  background: #324b92;
+  color: #fff;
+}
